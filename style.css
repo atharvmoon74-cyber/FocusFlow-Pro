@@ -1,0 +1,130 @@
+body {
+background:#0b132b;
+color:white;
+font-family:Arial;
+margin:0;
+overflow-x:hidden;
+}
+
+.stars {
+position:fixed;
+width:100%;
+height:100%;
+background:url('https://i.imgur.com/3ZQ3Z4X.png');
+animation:move 60s linear infinite;
+z-index:-2;
+}
+
+.moon {
+position:fixed;
+width:120px;
+height:120px;
+background:url('https://i.imgur.com/6o5X3xK.png');
+background-size:cover;
+top:10px;
+right:10px;
+z-index:-1;
+animation:float 5s infinite;
+}
+
+@keyframes move {
+from{background-position:0 0}
+to{background-position:1000px 1000px}
+}
+
+@keyframes float{
+0%{transform:translateY(0)}
+50%{transform:translateY(10px)}
+100%{transform:translateY(0)}
+}
+
+header{
+text-align:center;
+padding:10px;
+background:rgba(0,0,0,0.4);
+backdrop-filter:blur(10px);
+}
+
+section{
+margin:10px;
+padding:15px;
+background:rgba(17,24,39,0.7);
+border-radius:12px;
+backdrop-filter:blur(10px);
+}
+
+button{
+padding:8px 12px;
+margin:5px;
+background:linear-gradient(45deg,cyan,blue);
+border:none;
+color:white;
+border-radius:8px;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+input, select{
+padding:8px;
+margin:5px;
+width:90%;
+border-radius:8px;
+border:none;
+}
+
+.btnRow{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+#timer{
+font-size:32px;
+text-align:center;
+}
+
+.progress{
+width:100%;
+background:#333;
+height:15px;
+}
+
+#progressBar{
+width:0%;
+background:lime;
+height:100%;
+}
+
+.light{
+background:white;
+color:black;
+}
+
+.light section{
+background:#eee;
+color:black;
+}
+
+@media(max-width:600px){
+
+section{
+margin:5px;
+padding:10px;
+}
+
+button{
+font-size:12px;
+}
+
+#timer{
+font-size:26px;
+}
+}
+
+canvas{
+background:white;
+border-radius:10px;
+}

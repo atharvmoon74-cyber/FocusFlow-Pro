@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>FocusFlow Pro</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="manifest" href="manifest.json">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="stars"></div>
+<div class="moon"></div>
+
+<header>
+<h1>🌙 FocusFlow Pro</h1>
+
+<button onclick="toggleTheme()">Theme</button>
+<button onclick="installApp()">Install App</button>
+
+</header>
+
+<section class="timer">
+
+<h2>Timer</h2>
+
+<div id="timer">25:00</div>
+
+<div class="btnRow">
+<button onclick="setMode('pomodoro')">Pomodoro</button>
+<button onclick="setMode('short')">Short</button>
+<button onclick="setMode('long')">Long</button>
+</div>
+
+<div class="btnRow">
+<button onclick="startTimer()">Start</button>
+<button onclick="pauseTimer()">Pause</button>
+<button onclick="voice()">🎙 Voice</button>
+</div>
+
+</section>
+
+<section class="goal">
+
+<h2>Daily Goal</h2>
+
+<input id="goalInput" placeholder="Hours Goal">
+
+<button onclick="setGoal()">Set Goal</button>
+
+<div class="progress">
+<div id="progressBar"></div>
+</div>
+
+<p id="goalStatus"></p>
+
+</section>
+
+<section class="tasks">
+
+<h2>Tasks</h2>
+
+<input id="taskName" placeholder="Task">
+
+<select id="category">
+<option>Study</option>
+<option>Project</option>
+<option>Exam</option>
+<option>Personal</option>
+</select>
+
+<button onclick="addTask()">Add</button>
+
+<ul id="taskList"></ul>
+
+</section>
+
+<section class="analytics">
+
+<h2>Analytics</h2>
+
+<p id="total"></p>
+<p id="xp"></p>
+<p id="badge"></p>
+<p id="streak"></p>
+
+<canvas id="graph" height="200"></canvas>
+
+</section>
+
+<section class="music">
+
+<h2>Music</h2>
+
+<select id="playlist">
+<option value="1">Lo-Fi</option>
+<option value="2">Rain</option>
+<option value="3">Classical</option>
+</select>
+
+<button onclick="playMusic()">Play</button>
+<button onclick="stopMusic()">Stop</button>
+
+</section>
+
+<section class="ai">
+
+<h2>AI Mentor</h2>
+
+<p id="ai"></p>
+<button onclick="aiSuggest()">Get Tips</button>
+
+</section>
+
+<section class="share">
+
+<h2>Report Card</h2>
+
+<button onclick="generateImage()">Generate Image</button>
+
+<div id="imageReport"></div>
+
+</section>
+
+<footer>
+Smart Study Companion
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
